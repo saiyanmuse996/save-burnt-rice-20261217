@@ -1,8 +1,8 @@
 import os
 
 ENTRY = """1. Off heat, don't stir: spoon only pale top rice into a clean bowl, leaving dark grains behind.
-2. Cover bowl with a damp towel 5 minutes; steam loosens grains without wetting them.
-3. Fluff with a fork; if smoke lingers, add a pinch of salt or a few drops of lemon."""
+2. Lay bread on top, cover 5 minutes: it absorbs smoke while steam keeps grains separate, not mushy.
+3. Discard bread, fluff with a fork; add salt or lemon drops if smoke lingers."""
 
 assert 1 <= len(ENTRY) <= 280
 assert ENTRY.count("\n") == 2
